@@ -1,26 +1,27 @@
-# 👋 Hi, I'm Parikshit Chauhan
+# 💫 About Me:
+# Hey, I'm Parikshit Chauhan 👋<br><br>💻 **CSE (AI & ML) Student | Developer | Tech Enthusiast**<br><br>I'm a computer science student who enjoys exploring technology, learning new things, and turning ideas into something real.<br><br>I started coding out of curiosity, but over time, it became something I genuinely enjoy. I like experimenting with different technologies, building projects, solving problems, and understanding how things work behind the scenes.<br><br>I'm currently exploring the world of **Artificial Intelligence, Machine Learning, and Full-Stack Development**, while improving my skills in Data Structures and Algorithms.<br><br>### A little about what I do<br>- 🤖 Exploring AI & Machine Learning.<br>- 🌐 Building websites and full-stack applications.<br>- 🧠 Practicing DSA and solving coding problems.<br>- 🚀 Working on projects that solve real-world problems.<br>- 📚 Always learning, experimenting, and improving.<br><br>### Technologies I work with<br>**Languages:** Python, Java, JavaScript, C<br><br>**Frontend:** HTML, CSS, React.js, Tailwind CSS<br><br>**Backend:** Django, Flask, Node.js<br><br>**Database:** MySQL, PostgreSQL, MongoDB<br><br>**Tools:** Git, GitHub, VS Code, Postman<br><br>### What I'm working towards<br>I want to become a developer who doesn't just know how to write code but understands how to use technology to solve meaningful problems.<br><br>I'm still learning, making mistakes, building things, and figuring out what's next — and that's what makes this journey exciting.<br><br>### Let's Connect 🤝<br>Always happy to connect with developers, collaborate on projects, exchange ideas, and learn something new.<br><br>**Keep learning. Keep building. Keep growing.** 🚀
 
-🎓 BTech CSE-AIML Student | 💻 Aspiring Developer | 🔧 Tech Explorer
 
-Welcome to my GitHub! I'm currently pursuing a Bachelor's in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning. I enjoy learning by building — whether it's coding simple web pages, simulating Arduino circuits, or experimenting with Python.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_parikshit.01_?igsh=MXczNHVhamtxNm54MA==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/parikshit-chauhan-04169a3a5/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parikshitchauhan642@gmail.com) 
 
-## 🌱 Currently Learning
-- Python programming fundamentals
-- Web development (HTML, CSS)
-- Arduino prototyping and Tinkercad simulations
-- Clear documentation and beginner-friendly project design
+# 💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=parikshit930&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=parikshit930&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=parikshit930&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🛠️ Skills in Progress
-- Creative coding for visual impact
-- Simulation-based troubleshooting
-- Building accessible and practical tech solutions
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=parikshit930&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-## 📁 Projects
-I love working on small, meaningful projects that help me grow and connect with others. From glowing web intros to hardware simulations, each project is a step forward.
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-## 🤝 Let's Connect
-I'm always open to collaboration, feedback, and new ideas. Feel free to explore my repositories and follow along as I learn and build.
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=parikshit930&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=parikshit930&icon=0&color=0)](https://visitcount.itsvg.in)
 
-Thanks for visiting my profile!
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
